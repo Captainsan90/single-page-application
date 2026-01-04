@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dictionary SPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Dictionary App</h1>
+        </header>
+
+        <form class="search-box" id="search-form" aria-label="Dictionary Search">
+            <input 
+                type="text" 
+                id="search-input" 
+                placeholder="Search for a word..." 
+                aria-label="Word input"
+                required
+            >
+            <button type="submit" id="search-btn">Search</button>
+        </form>
+
+        <div id="message-container" class="message"></div>
+
+        <section id="result-container" class="result" aria-live="polite">
+            <div class="word-header">
+                <div>
+                    <h2 id="word-text"></h2>
+                    <p id="phonetic-text" class="phonetic"></p>
+                </div>
+                <button id="play-audio" class="audio-btn" aria-label="Play pronunciation">
+                    🔊
+                </button>
+            </div>
+
+            <div id="meanings-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
